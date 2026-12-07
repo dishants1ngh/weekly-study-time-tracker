@@ -1,0 +1,14 @@
+=== TEST 1: Valid entry (day=7, Chemistry, 50) ===
+Day (1=Mon ... 7=Sun): Subject: Minutes studied: Saved: Sun  Chemistry    50 min
+
+Last CSV line:
+7,Chemistry,50
+
+=== TEST 2: Invalid minutes (abc) ===
+Day (1=Mon ... 7=Sun): Subject: Minutes studied: Invalid entry: Minutes must be a positive whole number (e.g. 45).
+Day (1=Mon ... 7=Sun): Subject: Minutes studied: Invalid entry: Minutes must be greater than zero.
+
+=== TEST 3: Missing CSV file ===
+No data file found (study_log.csv). Add a session first.
+File 'study_log.csv' not found. Add a session first.
+File 'study_log.csv' not found. Add a session first.
